@@ -1,0 +1,7 @@
+path: C:/Users/asus/Downloads/dataset
+train: train/images
+val: val/images
+
+names:
+  0: With Helmet
+  1: Without Helmet
